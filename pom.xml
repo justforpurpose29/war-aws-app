@@ -18,7 +18,7 @@
     </dependencies>
 
     <build>
-        <finalName>myapp</finalName>
+        <finalName>war-aws-app</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
