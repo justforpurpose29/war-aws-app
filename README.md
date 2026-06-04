@@ -29,7 +29,7 @@ Follow these steps to set up the project locally and push it to GitHub:
    git init
    ```
 ```
-git remote add origin [https://github.com/justforpurpose29/war-aws-app.git]
+git remote add origin [https://github.com/<yourrepositaryid>/war-aws-app.git]
 
 ```
 2. Save Changes and Push to GitHub
