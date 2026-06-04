@@ -123,7 +123,7 @@ cd ~
 ```
 # Clone the repository using HTTPS
 ```
-git clone [https://github.com/justforpurpose29/war-aws-app.git](https://github.com/justforpurpose29/war-aws-app.git)
+git clone [https://github.com/repositoryid/war-aws-app.git]
 ```
 
 Step 5: Build the Application (Generate WAR file)
